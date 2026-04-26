@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    text-align: center;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.search-box {
+    margin: 20px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 60%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    border: none;
+    background: #007BFF;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#errorContainer {
+    color: red;
+}
+
+#retryBtn {
+    padding: 8px;
+    background: crimson;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.forecast {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.forecast-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 100px;
+}
+
+/* Skeleton */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+    background: linear-gradient(90deg, #e0e0e0 25%, #f5f5f5 50%, #e0e0e0 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    color: transparent;
+}
+
+#city.skeleton { height: 25px; }
+#temp.skeleton,
+#desc.skeleton,
+#humidity.skeleton,
+#wind.skeleton,
+#time.skeleton {
+    height: 15px;
+    margin: 8px 0;
+}
+
+.forecast-card.skeleton {
+    height: 80px;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>WeatherNow 🌤</h1>
+
+    <!-- Search -->
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city..." autocomplete="off">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Error -->
+    <div id="errorContainer">
+        <p id="errorMsg"></p>
+        <button id="retryBtn" style="display:none;">Retry</button>
+    </div>
+
+    <!-- Current Weather -->
+    <div class="card">
+        <h2 id="city" class="skeleton"></h2>
+        <p id="temp" class="skeleton"></p>
+        <p id="desc" class="skeleton"></p>
+        <p id="humidity" class="skeleton"></p>
+        <p id="wind" class="skeleton"></p>
+        <p id="time" class="skeleton"></p>
+    </div>
+
+    <!-- Forecast -->
+    <div class="forecast" id="forecast">
+        <div class="forecast-card skeleton"></div>
+        <div class="forecast-card skeleton"></div>
+        <div class="forecast-card skeleton"></div>
+        <div class="forecast-card skeleton"></div>
+        <div class="forecast-card skeleton"></div>
+        <div class="forecast-card skeleton"></div>
+        <div class="forecast-card skeleton"></div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
